@@ -36,7 +36,7 @@ This project provides a data-driven deep dive into employee turnover at a global
 ---
 
 ## 📊 Dashboard Preview
-![Dashboard Screenshot](Dashboard/Screenshots/dashboard_main_view.png)
+![Dashboard Screenshot](screenshots/Emp-attr.png)
 *An interactive Power BI dashboard featuring dynamic filtering by Department, Job Role, and Tenure.*
 
 ---
